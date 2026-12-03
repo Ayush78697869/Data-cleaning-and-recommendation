@@ -37,6 +37,13 @@ People Amit may know: [7, 8, 9, 10, 11, 12] ['Kunal', 'Anjali', 'Ravi', 'Sneha',
 
 The first line uses the cleaned sample, where Amit knows Priya and Priya knows Sara. The second line uses the network of 30 users in `data2.json`. Kunal and Anjali come first because each shares two friends with Amit. The other four share one.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/friends_dark.png">
+    <img alt="Friend graph for Amit in data2.json. His friends are Priya, Rahul, Sara, Neha and Vikram. Their friends are the suggestions: Kunal and Anjali with 2 mutual friends each, then Ravi, Sneha, Arjun and Meera with 1 each." src="assets/friends_light.png" width="830">
+  </picture>
+</p>
+
 ## 3. Pages you might like
 
 Users engage with pages, and here a like is the interaction that counts. If two users like the same page, they probably share interests, so the other pages each one likes are worth suggesting to the other. This is a basic form of collaborative filtering:
@@ -59,6 +66,13 @@ Pages You Might Like for User 1: [103, 105, 107]
 
 Two users who share a page with Amit also like page 103, so it scores 2 and comes first. Pages 105 and 107 score 1 each. Users with nothing in common with Amit add no suggestions.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pages_dark.png">
+    <img alt="Amit likes Python Developers and Data Science Enthusiasts. Kunal and Rahul also like the first, Priya and Neha the second. Their other pages are the suggestions: AI &amp; ML Community with a score of 2, Cloud Computing Pros and Blockchain Innovators with 1 each." src="assets/pages_light.png" width="830">
+  </picture>
+</p>
+
 ## Run it
 
 Python 3 is enough. There is nothing to install.
@@ -76,6 +90,7 @@ python pages_you_may_like.py
 | `data.json` | Raw sample: 5 users and 5 pages, with a blank name, an inactive user, a repeated friend and a repeated page id |
 | `data1.json` | The same sample after cleaning |
 | `data2.json` | A larger network of 30 users and 27 pages for the recommendations |
+| `assets/` | Diagrams of the two recommendation outputs above |
 
 ## Limits
 
